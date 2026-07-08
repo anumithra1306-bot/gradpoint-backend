@@ -8,6 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 @Entity
 @Table(name = "system_users")
@@ -22,6 +23,7 @@ public class User {
     private String username;
 
     @NotBlank
+    @JsonIgnore
     @Column(nullable = false)
     private String password;
 
